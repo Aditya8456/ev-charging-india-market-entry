@@ -1,0 +1,44 @@
+EV CHARGING INDIA — MARKET SIZING SUMMARY
+==================================================
+
+Base year for sizing: 2025 (last full calendar year of data)
+National PURE EV (4W) registrations, 2025: 1,565,717
+National ELECTRIC(BOV) (2W/3W) registrations, 2025: 791,143
+PURE EV YoY growth (2024 -> 2025): 217%
+
+--- Assumptions (sensitivity-testable) ---
+  pure_ev_public_charging_share: 0.7
+  bov_public_charging_share: 0.15
+  sessions_per_ev_per_week: 1.5
+  kwh_per_session: 25
+  sessions_per_charger_per_day: 6
+  sam_state_share_of_tam: 0.727
+  som_year1_share_of_sam: 0.05
+  som_year3_share_of_sam: 0.15
+
+--- TAM (National) ---
+  Addressable public-charging-dependent EV parc: 1,214,673 vehicles
+  Charging sessions / year: 94,744,521
+  Energy demand / year: 2,368,613,032 kWh
+  Charging points needed (at 6 sessions/day/charger): 43,262
+
+--- SAM (Top 10 states, 73% of national EV volume) ---
+  Charging sessions / year: 68,866,636
+  Energy demand / year: 1,721,665,902 kWh
+  Charging points needed: 31,446
+
+--- SOM (New entrant, realistic capturable share) ---
+  Year 1 (5% of SAM): 1,572 charging points
+  Year 3 (15% of SAM): 4,717 charging points
+
+--- Top 10 states by EV volume (2026 YTD) ---
+  Uttar Pradesh: 300,007 EVs (11.0% penetration)
+  Maharashtra: 244,964 EVs (11.1% penetration)
+  Karnataka: 198,545 EVs (14.1% penetration)
+  Tamil Nadu: 185,617 EVs (10.6% penetration)
+  Madhya Pradesh: 123,498 EVs (11.3% penetration)
+  Rajasthan: 107,938 EVs (9.8% penetration)
+  West Bengal: 107,268 EVs (12.0% penetration)
+  Kerala: 101,731 EVs (14.9% penetration)
+  Bihar: 96,808 EVs (9.6% penetration)
+  Odisha: 96,077 EVs (14.9% penetration)
